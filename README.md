@@ -18,7 +18,7 @@
 | Tavuk | 69,4 |
 | Zebra balığı | 51,4 |
 
-![Evrim ağacı](agac.png)
+![Evrim ağacı](indir.png)
 
 ## Yorum
 İnek, insana fareden daha benzer çıktı. Oysa fare insana evrimsel olarak daha yakın. Bunun olası nedenleri, kemirgenlerde dizilerin daha hızlı değişmesi ve yalnızca tek bir proteine bakmam. Daha güvenilir bir ağaç için çok sayıda gen gerekir.
